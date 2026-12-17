@@ -1,0 +1,83 @@
+---
+id: 3
+title: "TinkerBot"
+slug: "tinkerbot"
+tech: ["Next.js", "TypeScript", "React.js", "Sanity CMS", "GROQ", "Vercel", "Tailwind CSS"]
+description: "A fictional EdTech gaming platform featuring original educational game concepts for kids. Built with a content-driven architecture, SEO-friendly pages, and social sharing capabilities, along with download event tracking to measure user engagement."
+demo: "tinkerbot-games.vercel.app"
+repo: "github.com/zcdev/tinkerbot"
+tag: ["CMS", "SEO"]
+---
+
+![TinkerBot project homepage screenshot](/assets/tinkerbot.webp)
+
+[See Demo](https://tinkerbot-games.vercel.app)
+[Visit Repo](https://github.com/zcdev/tinkerbot)
+
+## Overview
+
+TinkerBot was built to demonstrate content modeling and reusable component architecture using Next.js, Sanity, Tailwind CSS, and TypeScript. The project explores real-world engineering challenges through download event tracking to understand user engagement, URL-driven dynamic routing and navigation, user-friendly interactions, and SEO optimization. It also highlights engineering considerations and trade-offs involved in designing and implementing these features.
+
+## Goals
+
+<ul className="list"> <li>Build a content-driven website using custom schema design, content modeling, GROQ queries, Sanity Studio integration, and Portable Text.</li> <li>Manage the Next.js application and Sanity Studio within a single repository.</li> <li>Generate game pages from Sanity documents using reusable components and URL-based dynamic routing.</li> <li>Track game download interactions using rate limiting and popularity rankings, integrating Upstash Redis with Sanity.</li> <li>Centralize type definitions and ensure type-safe data handling across the application.</li> <li>Generate dynamic metadata with page-specific SEO configurations and social sharing images.</li> </ul>
+
+## Features
+
+**1. Sanity Schema Design and GROQ Integration**
+
+<ul className="list"> <li>Designed multiple content models, including Home, Game, Game Character, and Gameplay Highlight schemas.</li> <li>Used GROQ queries to retrieve structured content from Sanity.</li> <li>Implemented cached data fetching to optimize server-side rendering.</li> <li>Applied document and object schemas to organize reusable and page-specific content.</li> </ul>
+
+**2. Reusable Component Architecture**
+
+<ul className="list"> <li>Built a shared responsive hero image component to support multiple pages and device viewports.</li> <li>Implemented reusable page layouts, dynamic routing, and navigation patterns.</li> <li>Created reusable Portable Text components to render rich text content with consistent formatting.</li> </ul>
+
+**3. Download Event Tracking and Game Rankings**
+
+<ul className="list"> <li>Developed utility functions to sort and rank games based on download activity.</li> <li>Tracked interactions with game download buttons, displaying a confirmation modal and incrementing the corresponding download counter in Sanity.</li> <li>Integrated Upstash Redis to implement rate limiting and help prevent excessive event submissions.</li> <li>Used Sanity as the persistent store for game download counts without introducing a separate database.</li> </ul>
+
+**4. Scrollable Game Cards Section**
+
+<ul className="list">
+<li>Rendered game cards dynamically from sorted Sanity documents using a reusable GameCard component.</li>
+<li>Implemented a vertically scrollable card container on desktop using Tailwind CSS utility classes.</li>
+<li>Applied responsive sizing and overflow behavior to adapt the section across viewport sizes.</li>
+<li>Customized scrollbar visibility using Tailwind arbitrary properties to maintain a cleaner interface.</li>
+</ul>
+
+**5. Animated Sky Background**
+
+<ul className="list"> <li>Created a looping cloud animation using a CSS background image and custom keyframes.</li> <li>Animated background positioning horizontally over a 20-second linear infinite loop.</li> <li>Used a lightweight CSS-only approach without additional JavaScript or animation libraries.</li> <li>Respected the user's reduced-motion preference by disabling background and download icon animations.</li> </ul>
+
+**6. Responsive Grid and Flex Layouts**
+
+<ul className="list">
+<li>Developed responsive layouts for game characters and gameplay highlights using CSS Grid and Flexbox.</li>
+<li>Handled varying content lengths and image dimensions across different viewport sizes.</li>
+</ul>
+
+**7. SEO and Social Sharing Optimization**
+
+<ul className="list">
+<li>Generated dynamic, page-specific metadata using Next.js.</li>
+<li>Implemented Open Graph metadata and dynamically generated social sharing images for individual game pages.</li>
+</ul>
+
+## Challenges & Trade-offs
+
+Lighthouse performance evaluations highlighted opportunities to reduce image payload sizes. However, some images were intentionally shared across multiple sections with different display dimensions.
+
+Rather than creating and maintaining separate image assets across multiple Sanity documents, I prioritized a reusable content model that kept related assets centralized within the same document. This simplified content management and reduced duplication, while introducing a trade-off between asset reuse and image delivery optimization.
+
+## What This Project Demonstrates
+
+<ul className="list">
+<li>Headless CMS integration and structured content modeling.</li>
+<li>Reusable component architecture and dynamic page generation.</li>
+<li>Type-safe application development with TypeScript.</li>
+<li>Server-side data fetching and caching strategies.</li>
+<li>Event tracking, rate limiting, and engagement-based content ranking.</li>
+<li>Responsive UI development and image management.</li>
+<li>SEO implementation and dynamic Open Graph metadata generation.</li>
+<li>Deployment workflows and dependency security maintenance.</li>
+</ul>
