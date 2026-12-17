@@ -4,10 +4,6 @@ import { getProjectMeta } from "../utils/index-metadata";
 import { sortProjectDocsById } from "../utils/sort-content";
 import ResponsiveImage from "../components/ResponsiveImage";
 import ListPills from "../components/PillsList";
-import { ImLab } from "react-icons/im";
-import { BsUniversalAccess } from "react-icons/bs";
-import { BiBot } from "react-icons/bi";
-import { AiOutlineSound } from "react-icons/ai";
 
 export default async function ProjectIndex() {
   const docs: MdxMeta[] = getProjectMeta();
@@ -44,15 +40,6 @@ export default async function ProjectIndex() {
                   </Link>
                 </div>
               </div>
-              <ul className="pill flex flex-wrap gap-2 mt-2">
-                {doc.tag && doc.tag.map((item) => (
-                  <li key={item} className="text-sm text-black bg-green-200 rounded-full px-2 py-1">
-                    {item === "Experimental" ? <ImLab className="inline-block text-xs mr-1 mt-[-5px]" />
-                      : item === "A11y" ? <BsUniversalAccess className="inline-block text-md mr-1 mt-[-5px]" /> : item === "AI" ? <BiBot className="inline-block text-lg mr-1 mt-[-5px]" />
-                        : item === "With Sounds" ? <AiOutlineSound className="inline-block text-lg mr-1 mt-[-5px]" /> : null}
-                    {item.replace(", ", "")}
-                  </li>))}
-              </ul>
               <ListPills items={doc.tech} />
               <p className="text-base text-[17px] mt-3 mb-4 pr-4">{doc.description}</p>
             </div>
