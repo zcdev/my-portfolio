@@ -10,20 +10,22 @@ export default function Home() {
         <h2 className="title text-[21px] text-purple-800 mb-1 dark:text-purple-300">
           Frontend Developer
         </h2>
-        <h3 className="text-black text-md dark:text-white font-semibold">CMS Development &bull; Landing Pages &bull; Email Marketing</h3>
         <p className="text-base text-[17px] mb-4">
-          I build accessible, responsive, and high-performing digital experiences that connect frontend engineering with marketing and business goals.
+          I'm a product-minded frontend developer focused on building visually engaging, user-centered, and personalized digital experiences.
         </p>
         <p className="text-base text-[17px] mb-4">
-          With 10+ years of experience in digital production and marketing web development, I specialize in building scalable websites, landing pages, email templates, and content-driven experiences using modern frontend technologies.
+          With 10+ years of experience across web and email development, I bring a versatile background that bridges technology, design, and marketing. I've helped teams streamline workflows, improve efficiency, and deliver customer-focused digital experiences at scale.
+        </p>
+        <p className="text-base text-[17px] mb-4">
+          My experience spans building pixel-perfect, responsive, and accessible CMS-driven websites, landing pages, reusable UI components, and email templates, as well as supporting marketing automation, workflow optimization, and campaign execution.
         </p>
         <p className="text-base text-[17px] mb-5 pb-6 border-b-1 border-zinc-200">
-          My work focuses on accessibility, usability, performance, and maintainability, while helping marketing teams streamline production workflows, deliver consistent digital experiences, and support meaningful business outcomes.
+          As my focus continues to evolve toward modern frontend development, I'm expanding my expertise in React.js, Next.js, and TypeScript while staying current with emerging technologies, AI-assisted development, and evolving industry best practices. I also bring a strong foundation in marketing technology and digital experience development.
         </p>
         <IconLinksSection />
       </aside>
       <section className="mb-16 col-span-8 lg:col-span-6">
-        <h2 className="text-3xl font-semibold mb-4">Featured Projects</h2>
+        <h3 className="text-3xl font-semibold mb-4">Featured Projects</h3>
         <ProjectIndex />
       </section>
     </main>

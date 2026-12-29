@@ -18,12 +18,6 @@ export default function IconLinksSection() {
                     </Link>
                 </IconContext.Provider>
             </div>
-            <Link
-                href="/blog"
-                className="text-lg text-purple-800 dark:text-purple-300 hover:underline align-middle inline-block"
-            >
-                Visit Blog <RxArrowRight className="icon-inline align-[-0.24em]" />
-            </Link>
         </section>
     );
 }
